@@ -14,7 +14,7 @@
     "@cosmjs/proto-signing": "0.39.0",
     "@emurgo/cardano-serialization-lib-nodejs": "17.0.0",
     "@glif/filecoin-address": "4.0.0",
-    "@mysten/sui": "2.39.1",
+    "@mysten/sui": "3.0.1",
     "@noble/curves": "2.4.0",
     "@noble/hashes": "2.4.0",
     "@scure/base": "2.4.0",
