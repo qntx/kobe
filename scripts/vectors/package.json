@@ -9,20 +9,20 @@
   "dependencies": {
     "@aptos-labs/ts-sdk": "7.5.0",
     "@bitauth/libauth": "3.0.0",
-    "@buildonspark/spark-sdk": "0.16.0",
+    "@buildonspark/spark-sdk": "0.17.0",
     "@cosmjs/crypto": "0.39.0",
     "@cosmjs/proto-signing": "0.39.0",
     "@emurgo/cardano-serialization-lib-nodejs": "17.0.0",
     "@glif/filecoin-address": "4.0.0",
     "@mysten/sui": "2.39.1",
-    "@noble/curves": "2.4.0",
-    "@noble/hashes": "2.4.0",
+    "@noble/curves": "2.5.0",
+    "@noble/hashes": "2.5.0",
     "@scure/base": "2.4.0",
     "@scure/bip32": "2.4.0",
     "@scure/bip39": "2.4.0",
     "@scure/btc-signer": "2.4.1",
     "@solana/kit": "8.6.0",
-    "@stellar/stellar-sdk": "17.4.0",
+    "@stellar/stellar-sdk": "17.5.0",
     "@ton/core": "0.63.1",
     "@ton/ton": "16.3.0",
     "@trustwallet/wallet-core": "4.10.0",
@@ -36,8 +36,8 @@
     "nostr-tools": "2.26.1",
     "ripple-address-codec": "5.0.1",
     "tronweb": "6.5.2",
-    "viem": "2.58.8",
-    "xrpl": "5.3.0"
+    "viem": "2.58.10",
+    "xrpl": "5.4.0"
   },
   "overrides": {
     "node-forge": "1.3.1"
