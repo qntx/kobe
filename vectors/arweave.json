@@ -1,12 +1,12 @@
 {
-  "source": "Wander call path (bip39-web-crypto 4.0.1 + human-crypto-keys 0.1.4, node-forge 1.3.1 via overrides). node-forge 0.8.5 run in an isolated project (overrides pin) produced byte-identical JWKs and addresses for all three cases. ECDSA cross-checked against kobe v4.0.0 release binary.",
+  "source": "Wander call path (bip39-web-crypto 4.0.1 + human-crypto-keys 0.1.4, node-forge 1.4.4 via overrides). node-forge 0.8.5 run in an isolated project (overrides pin) produced byte-identical JWKs and addresses for all three cases. ECDSA cross-checked against kobe v4.0.0 release binary.",
   "rsa": [
     {
       "id": "abandon12",
       "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
       "passphrase": "",
       "address": "l55sI4sCbT9d9AV6WKz2DQpnW4Ld0EcBAZv-CMv_HAQ",
-      "ms": 153333,
+      "ms": 17647,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
@@ -26,7 +26,7 @@
       "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
       "passphrase": "",
       "address": "tJq3qdBq0dO4y-orolSeNm9CdgyVam2F02ECD2QyjBE",
-      "ms": 61917,
+      "ms": 7634,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
@@ -48,7 +48,7 @@
       "mnemonic": "legal winner thank year wave sausage worth useful legal winner thank yellow",
       "passphrase": "TREZOR",
       "address": "YTiAzkZMzWUapZk6YFY9Yjvr0bzVii2dFRFWn2itzLs",
-      "ms": 98996,
+      "ms": 11128,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
