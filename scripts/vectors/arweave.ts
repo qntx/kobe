@@ -2,7 +2,7 @@
 // RSA vectors follow Wander's exact call path:
 //   bip39-web-crypto 4.0.1 mnemonicToSeed ->
 //   human-crypto-keys 0.1.4 getKeyPairFromSeed(seed, {id:'rsa', modulusLength:4096},
-//     {privateKeyFormat:'pkcs8-der'})  with node-forge forced to 1.3.1.
+//     {privateKeyFormat:'pkcs8-der'})  with node-forge forced to 1.4.4.
 // The finish-branch audit replays forge's algorithm (hmac-drbg 1.0.1 + BigInt)
 // and asserts p/q/n equal the JWK, recording which regeneration branch fired.
 // ECDSA vectors cross-check kobe v4.0.0 release output against @scure/bip32.
@@ -20,7 +20,7 @@ const V4 = process.env.KOBE_V4 ?? "/tmp/kobe-v4/target/release/kobe";
 const E = 65537n;
 const DELTA = [6n, 4n, 2n, 4n, 2n, 4n, 6n, 2n];
 
-// jsbn first-byte masking + forge PRIMEINC — replay of node-forge 1.3.1.
+// jsbn first-byte masking + forge PRIMEINC — replay of node-forge 1.4.4.
 function rand(drbg: Drbg, b: number): bigint {
   const n = (b >> 3) + 1;
   const x = Buffer.from(drbg.generate(n, "hex"), "hex");
@@ -127,7 +127,7 @@ for (const id of ["abandon12", "m24"]) {
 console.log(`ecdsa: ${ecdsaVectors.length} vectors vs v4 ok`);
 
 const doc = {
-  source: "Wander call path (bip39-web-crypto 4.0.1 + human-crypto-keys 0.1.4, node-forge 1.3.1 via overrides); node-forge 0.8.5 verified byte-identical in a separate run. ECDSA cross-checked against kobe v4.0.0 release binary.",
+  source: "Wander call path (bip39-web-crypto 4.0.1 + human-crypto-keys 0.1.4, node-forge 1.4.4 via overrides). node-forge 0.8.5 run in an isolated project (overrides pin) produced byte-identical JWKs and addresses for all three cases. ECDSA cross-checked against kobe v4.0.0 release binary.",
   rsa: rsaVectors,
   ecdsa: ecdsaVectors,
 };
