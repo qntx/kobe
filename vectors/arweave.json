@@ -6,7 +6,7 @@
       "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about",
       "passphrase": "",
       "address": "l55sI4sCbT9d9AV6WKz2DQpnW4Ld0EcBAZv-CMv_HAQ",
-      "ms": 17647,
+      "ms": 33380,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
@@ -26,7 +26,7 @@
       "mnemonic": "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon art",
       "passphrase": "",
       "address": "tJq3qdBq0dO4y-orolSeNm9CdgyVam2F02ECD2QyjBE",
-      "ms": 7634,
+      "ms": 20207,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
@@ -48,7 +48,7 @@
       "mnemonic": "legal winner thank year wave sausage worth useful legal winner thank yellow",
       "passphrase": "TREZOR",
       "address": "YTiAzkZMzWUapZk6YFY9Yjvr0bzVii2dFRFWn2itzLs",
-      "ms": 11128,
+      "ms": 35028,
       "jwk": {
         "kty": "RSA",
         "e": "AQAB",
