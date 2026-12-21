@@ -7,7 +7,7 @@
     "crosscheck": "bun run crosscheck.ts"
   },
   "dependencies": {
-    "@aptos-labs/ts-sdk": "7.5.0",
+    "@aptos-labs/ts-sdk": "8.0.2",
     "@bitauth/libauth": "3.0.0",
     "@buildonspark/spark-sdk": "0.17.0",
     "@cosmjs/crypto": "0.39.0",
