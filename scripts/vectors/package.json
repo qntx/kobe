@@ -33,11 +33,11 @@
     "lodash": "4.18.1",
     "micro-key-producer": "0.10.2",
     "near-seed-phrase": "0.2.1",
-    "node-forge": "1.4.4",
+    "node-forge": "1.4.5",
     "nostr-tools": "2.26.1",
     "ripple-address-codec": "5.0.1",
     "tronweb": "6.5.2",
-    "viem": "2.58.11",
+    "viem": "2.58.13",
     "xrpl": "5.4.0"
   },
   "overrides": {
