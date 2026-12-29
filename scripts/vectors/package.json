@@ -38,7 +38,7 @@
     "ripple-address-codec": "6.0.0",
     "tronweb": "6.5.2",
     "viem": "2.58.14",
-    "xrpl": "5.4.0"
+    "xrpl": "6.0.0"
   },
   "overrides": {
     "node-forge": "1.4.4",
