@@ -35,7 +35,7 @@
     "near-seed-phrase": "0.2.1",
     "node-forge": "1.4.5",
     "nostr-tools": "2.26.1",
-    "ripple-address-codec": "5.0.1",
+    "ripple-address-codec": "6.0.0",
     "tronweb": "6.5.2",
     "viem": "2.58.14",
     "xrpl": "5.4.0"
