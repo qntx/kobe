@@ -13,6 +13,11 @@ no-default-features = false
 [output]
 feature-depth = 1
 
+# pin-project-lite 0.2.19 (2026-12-06): accepted exception to the
+# 7-day cooldown — every earlier 0.2.x release was yanked for a
+# soundness bug, including the 0.2.17 this workspace previously
+# resolved, so the youngest sound release is adopted ahead of schedule.
+
 [advisories]
 db-path = "$CARGO_HOME/advisory-dbs"
 db-urls = ["https://github.com/RustSec/advisory-db"]
